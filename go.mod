@@ -10,5 +10,5 @@ require (
 	github.com/ncruces/go-dns v1.3.4
 	github.com/things-go/go-socks5 v0.1.4
 	golang.org/x/crypto/x509roots/fallback v0.0.0-20261204221139-988db5b9fb6e
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 )
