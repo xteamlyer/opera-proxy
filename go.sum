@@ -12,5 +12,7 @@ go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
 go.yaml.in/yaml/v3 v3.0.5/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
 golang.org/x/crypto/x509roots/fallback v0.0.0-20261209163907-f33c338f61b1 h1:v+z1jf08acvi3nR5qPuQOt4XP8tCSiX/1FEmKIe1f1k=
 golang.org/x/crypto/x509roots/fallback v0.0.0-20261209163907-f33c338f61b1/go.mod h1:HPze8vhfG6fO06AM+VSvxRm4E3+5Yk375mgrJ5M2z1E=
+golang.org/x/crypto/x509roots/fallback v0.0.0-20261211175646-6ecee1051c3c h1:gnBgSOAJKsEwE40CXsxADXbPPtvg0WH2/wTPKGzGENY=
+golang.org/x/crypto/x509roots/fallback v0.0.0-20261211175646-6ecee1051c3c/go.mod h1:HPze8vhfG6fO06AM+VSvxRm4E3+5Yk375mgrJ5M2z1E=
 golang.org/x/net v0.65.0 h1:NiZK95UyWpPSIeZVsl5H2z+a8qIkbdgqW0FklA2Bpmw=
 golang.org/x/net v0.65.0/go.mod h1:ZX1VKpGHFtZWlJzoohc4zR6CQMLvEsAdDFWxAOLWRwQ=
